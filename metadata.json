@@ -1,0 +1,6 @@
+{
+  "name": "Hyderabad Hub",
+  "description": "Everything Hyderabad in One Place. Hyperlocal platform with jobs, restaurants, hospitals, events, news, directories, and Gemini-powered smart local assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
